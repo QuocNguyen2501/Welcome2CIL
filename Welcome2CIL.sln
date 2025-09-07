@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Welcome2CIL", "Welcome2CIL\Welcome2CIL.csproj", "{9F8C6D99-2806-4A5B-AA95-46117D23DB3C}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Welcome2CIL.VisualBasic", "Welcome2CIL.VisualBasic\Welcome2CIL.VisualBasic.vbproj", "{C200D2B8-9A26-4DB8-98CA-2CA1B00B5718}"
+EndProject
+Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "Welcome2CIL.FSharp", "Welcome2CIL.FSharp\Welcome2CIL.FSharp.fsproj", "{2D2DB5FA-0C55-479A-A5D7-EAD84B783106}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F8C6D99-2806-4A5B-AA95-46117D23DB3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F8C6D99-2806-4A5B-AA95-46117D23DB3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F8C6D99-2806-4A5B-AA95-46117D23DB3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F8C6D99-2806-4A5B-AA95-46117D23DB3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C200D2B8-9A26-4DB8-98CA-2CA1B00B5718}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C200D2B8-9A26-4DB8-98CA-2CA1B00B5718}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C200D2B8-9A26-4DB8-98CA-2CA1B00B5718}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C200D2B8-9A26-4DB8-98CA-2CA1B00B5718}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D2DB5FA-0C55-479A-A5D7-EAD84B783106}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D2DB5FA-0C55-479A-A5D7-EAD84B783106}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D2DB5FA-0C55-479A-A5D7-EAD84B783106}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D2DB5FA-0C55-479A-A5D7-EAD84B783106}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {162FB967-EBA7-40E5-BE7D-927BB6913A59}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Welcome2CIL.FSharp\Welcome2CIL.FSharp.fsproj" />
+    <ProjectReference Include="..\Welcome2CIL.VisualBasic\Welcome2CIL.VisualBasic.vbproj" />
+  </ItemGroup>
+
+</Project>
